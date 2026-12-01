@@ -1,1 +1,39 @@
+# Private notes and planning docs (kept local on purpose)
 md/
+
+# Python virtual environment
+.venv/
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data: downloaded and generated, rebuilt by scripts/build_dataset.py
+data/raw/
+data/processed/
+
+# Model weights and large arrays
+*.pt
+*.pth
+*.safetensors
+*.npy
+
+# Secrets: never commit real keys. .env.example (names only) is allowed.
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
